@@ -1,0 +1,9 @@
+PySide6
+speechrecognition
+pyaudio
+mediapipe
+opencv-python
+pyautogui
+pygetwindow
+pycaw
+keyboard
